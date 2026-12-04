@@ -1,104 +1,752 @@
 {
-  "capturedAt": "2026-12-04T08:55:16.722Z",
+  "capturedAt": "2026-12-04T17:29:04.117Z",
   "steamId": "76561199196193444",
   "timezone": "Asia/Shanghai",
-  "totalPlays": 526,
+  "totalPlays": 4222,
   "scenarios": [
     {
       "id": "2152",
       "scenarioName": "Kindafar Long Strafes",
-      "plays": 273,
-      "score": 15858
+      "plays": 595,
+      "score": 17964
     },
     {
-      "id": "43",
-      "scenarioName": "1wall5targets_pasu Reload",
-      "plays": 38,
-      "score": 82
+      "id": "75962",
+      "scenarioName": "SmoothBot Invincible Goated 75%",
+      "plays": 374,
+      "score": 4014
     },
     {
-      "id": "27713",
-      "scenarioName": "e1se Far Angle Smoothness EASY",
-      "plays": 38,
-      "score": 251
+      "id": "84880",
+      "scenarioName": "voxTargetSwitch 2 Large",
+      "plays": 209,
+      "score": 121.05
     },
     {
-      "id": "374",
-      "scenarioName": "Ascended Tracking 90 Smooth",
-      "plays": 23,
-      "score": 17308.78
+      "id": "2107",
+      "scenarioName": "PGTI Voltaic Easy 80%",
+      "plays": 202,
+      "score": 2265
     },
     {
-      "id": "48910",
-      "scenarioName": "close diff bots",
-      "plays": 19,
-      "score": 600
+      "id": "128696",
+      "scenarioName": "WhisphereRawControl Larger + Slowed",
+      "plays": 202,
+      "score": 14076
     },
     {
-      "id": "525",
-      "scenarioName": "fuglaaXYLongstrafes",
-      "plays": 17,
-      "score": 428
+      "id": "84199",
+      "scenarioName": "WhisphereRawControl",
+      "plays": 201,
+      "score": 10269
     },
     {
-      "id": "1103",
-      "scenarioName": "gp close long strafes",
-      "plays": 17,
-      "score": 4806.55
+      "id": "653",
+      "scenarioName": "voxTargetSwitch Click",
+      "plays": 157,
+      "score": 95
     },
     {
-      "id": "24967",
-      "scenarioName": "VT Smoothbot Novice",
-      "plays": 17,
-      "score": 2771
+      "id": "13681",
+      "scenarioName": "Air Angelic 4 Voltaic Easy 80% (Good Version)",
+      "plays": 137,
+      "score": 3846
+    },
+    {
+      "id": "544",
+      "scenarioName": "1wall5targets_pasu slow",
+      "plays": 124,
+      "score": 152
+    },
+    {
+      "id": "12018",
+      "scenarioName": "B180 Voltaic Easy 92%",
+      "plays": 116,
+      "score": 90
+    },
+    {
+      "id": "128781",
+      "scenarioName": "Air Voltaic Easy Invincible 4 80%",
+      "plays": 84,
+      "score": 3803
+    },
+    {
+      "id": "42",
+      "scenarioName": "Air Angelic 4 Voltaic Easy",
+      "plays": 76,
+      "score": 3532
     },
     {
       "id": "2",
       "scenarioName": "1wall 6targets small",
-      "plays": 15,
-      "score": 930.41
+      "plays": 67,
+      "score": 1010.38
     },
     {
-      "id": "1235",
-      "scenarioName": "Kindaclose Mid Strafes",
-      "plays": 15,
-      "score": 11682
+      "id": "27713",
+      "scenarioName": "e1se Far Angle Smoothness EASY",
+      "plays": 61,
+      "score": 318.25
     },
     {
-      "id": "25165",
-      "scenarioName": "Houston Outlaws - Ground Tracking",
-      "plays": 15,
-      "score": 2357
+      "id": "98285",
+      "scenarioName": "VT Popcorn Novice S5",
+      "plays": 60,
+      "score": 730
     },
     {
-      "id": "27635",
-      "scenarioName": "Overwatch 2 - Vertical Tracking",
-      "plays": 15,
-      "score": 5250
+      "id": "101560",
+      "scenarioName": "VT Snake Track Novice S5",
+      "plays": 55,
+      "score": 3599
     },
     {
-      "id": "233",
-      "scenarioName": "Narrow Strafe",
-      "plays": 10,
-      "score": 722.9
+      "id": "89547",
+      "scenarioName": "Controlsphere Click Easy",
+      "plays": 53,
+      "score": 56
     },
     {
-      "id": "15205",
-      "scenarioName": "Humanoid Strafe Flat",
-      "plays": 10,
-      "score": 31.42
+      "id": "135509",
+      "scenarioName": "FloatTS Angelic Easy Larger",
+      "plays": 52,
+      "score": 107
+    },
+    {
+      "id": "34963",
+      "scenarioName": "Whisphere",
+      "plays": 51,
+      "score": 12950
+    },
+    {
+      "id": "43",
+      "scenarioName": "1wall5targets_pasu Reload",
+      "plays": 48,
+      "score": 103
+    },
+    {
+      "id": "129353",
+      "scenarioName": "beanTS Larger",
+      "plays": 47,
+      "score": 131
+    },
+    {
+      "id": "76965",
+      "scenarioName": "Popcorn MV Novice",
+      "plays": 46,
+      "score": 370
+    },
+    {
+      "id": "128694",
+      "scenarioName": "Air Voltaic Invincible 7 Easy 80%",
+      "plays": 46,
+      "score": 3282
+    },
+    {
+      "id": "1103",
+      "scenarioName": "gp close long strafes",
+      "plays": 44,
+      "score": 5073.91
+    },
+    {
+      "id": "128818",
+      "scenarioName": "domiSwitch Easy Slower",
+      "plays": 44,
+      "score": 6324.8
+    },
+    {
+      "id": "374",
+      "scenarioName": "Ascended Tracking 90 Smooth",
+      "plays": 39,
+      "score": 19415.1
     },
     {
       "id": "10420",
       "scenarioName": "1wall6targets TE",
-      "plays": 3,
-      "score": 126.56
+      "plays": 34,
+      "score": 152.1
+    },
+    {
+      "id": "106186",
+      "scenarioName": "VT Frogtagon Novice S5",
+      "plays": 34,
+      "score": 980
+    },
+    {
+      "id": "107281",
+      "scenarioName": "VT Controlsphere Intermediate S5 80%",
+      "plays": 34,
+      "score": 4133
+    },
+    {
+      "id": "128775",
+      "scenarioName": "Polarized Hell Easy 40% Slower",
+      "plays": 33,
+      "score": 2510
+    },
+    {
+      "id": "103209",
+      "scenarioName": "VT 1w3ts Intermediate S5",
+      "plays": 32,
+      "score": 1090.13
+    },
+    {
+      "id": "48910",
+      "scenarioName": "close diff bots",
+      "plays": 31,
+      "score": 605
+    },
+    {
+      "id": "104862",
+      "scenarioName": "VT DriftTS Novice S5",
+      "plays": 31,
+      "score": 432
+    },
+    {
+      "id": "1235",
+      "scenarioName": "Kindaclose Mid Strafes",
+      "plays": 28,
+      "score": 14112
+    },
+    {
+      "id": "104868",
+      "scenarioName": "VT DotTS Novice S5",
+      "plays": 28,
+      "score": 1101
+    },
+    {
+      "id": "124979",
+      "scenarioName": "Leaptrack Goated 75% Slightly Larger",
+      "plays": 28,
+      "score": 2388
+    },
+    {
+      "id": "128693",
+      "scenarioName": "Whisphere Small & Slow 55%",
+      "plays": 28,
+      "score": 14000
+    },
+    {
+      "id": "783",
+      "scenarioName": "Pokeball Frenzy Auto TE Wide",
+      "plays": 26,
+      "score": 2940
+    },
+    {
+      "id": "24967",
+      "scenarioName": "VT Smoothbot Novice",
+      "plays": 24,
+      "score": 3887
+    },
+    {
+      "id": "57757",
+      "scenarioName": "1w2ts Pasu Perfected Easy",
+      "plays": 24,
+      "score": 110
+    },
+    {
+      "id": "104835",
+      "scenarioName": "VT EddieTS Novice S5",
+      "plays": 24,
+      "score": 900
+    },
+    {
+      "id": "98059",
+      "scenarioName": "VT Pasu Novice S5",
+      "plays": 23,
+      "score": 871.05
+    },
+    {
+      "id": "27635",
+      "scenarioName": "Overwatch 2 - Vertical Tracking",
+      "plays": 22,
+      "score": 6555
+    },
+    {
+      "id": "98047",
+      "scenarioName": "VT Raw Control Novice S5",
+      "plays": 22,
+      "score": 3450
+    },
+    {
+      "id": "129352",
+      "scenarioName": "Pasu Angelic 20% Larger 80% Speed",
+      "plays": 22,
+      "score": 97
+    },
+    {
+      "id": "25165",
+      "scenarioName": "Houston Outlaws - Ground Tracking",
+      "plays": 21,
+      "score": 2387
+    },
+    {
+      "id": "104830",
+      "scenarioName": "VT FlyTS Novice S5",
+      "plays": 20,
+      "score": 550
+    },
+    {
+      "id": "233",
+      "scenarioName": "Narrow Strafe",
+      "plays": 17,
+      "score": 1123.95
+    },
+    {
+      "id": "103262",
+      "scenarioName": "VT Penta Bounce Novice S5",
+      "plays": 17,
+      "score": 460
+    },
+    {
+      "id": "103765",
+      "scenarioName": "VT Controlsphere Novice S5",
+      "plays": 17,
+      "score": 3036
+    },
+    {
+      "id": "215",
+      "scenarioName": "1w3ts reload",
+      "plays": 15,
+      "score": 88
+    },
+    {
+      "id": "103210",
+      "scenarioName": "VT 1w4ts Novice S5",
+      "plays": 15,
+      "score": 1137.42
+    },
+    {
+      "id": "15205",
+      "scenarioName": "Humanoid Strafe Flat",
+      "plays": 14,
+      "score": 45.49
+    },
+    {
+      "id": "89821",
+      "scenarioName": "Pasu Angelic 20% Larger",
+      "plays": 14,
+      "score": 80
+    },
+    {
+      "id": "42505",
+      "scenarioName": "tamTargetSwitch Smooth Easy",
+      "plays": 13,
+      "score": 30
+    },
+    {
+      "id": "128776",
+      "scenarioName": "Air Pure Intermediate Slower No UFO",
+      "plays": 13,
+      "score": 919.46
+    },
+    {
+      "id": "128920",
+      "scenarioName": "1w3ts Pasu Perfected Micro Goated Larger 80%",
+      "plays": 13,
+      "score": 1334
+    },
+    {
+      "id": "5137",
+      "scenarioName": "Controlsphere rAim Easy",
+      "plays": 12,
+      "score": 11373
+    },
+    {
+      "id": "98060",
+      "scenarioName": "VT PGT Novice S5",
+      "plays": 12,
+      "score": 3343
+    },
+    {
+      "id": "348",
+      "scenarioName": "SmoothBot Invincible Goated",
+      "plays": 11,
+      "score": 3444
+    },
+    {
+      "id": "98030",
+      "scenarioName": "VT ww5t Novice S5",
+      "plays": 11,
+      "score": 1320
+    },
+    {
+      "id": "98054",
+      "scenarioName": "VT Floating Heads Novice S5",
+      "plays": 11,
+      "score": 670.59
+    },
+    {
+      "id": "131872",
+      "scenarioName": "Air CELESTIAL No UFO Easy Slowed",
+      "plays": 11,
+      "score": 890.9
     },
     {
       "id": "16",
       "scenarioName": "1wall5targets_pasu",
+      "plays": 10,
+      "score": 75.25
+    },
+    {
+      "id": "1607",
+      "scenarioName": "Floating Heads Timing 400% Larger",
+      "plays": 10,
+      "score": 2952
+    },
+    {
+      "id": "83485",
+      "scenarioName": "Controlsphere rAim Easy 90%",
+      "plays": 10,
+      "score": 11835
+    },
+    {
+      "id": "105132",
+      "scenarioName": "VT ControlTS Novice S5",
+      "plays": 10,
+      "score": 460
+    },
+    {
+      "id": "128692",
+      "scenarioName": "Controlsphere Far, Far Larger 90%",
+      "plays": 10,
+      "score": 11550
+    },
+    {
+      "id": "98867",
+      "scenarioName": "cloverRawControl Easy 80% Speed",
+      "plays": 9,
+      "score": 8394
+    },
+    {
+      "id": "24955",
+      "scenarioName": "VT Bounceshot Intermediate",
+      "plays": 8,
+      "score": 620
+    },
+    {
+      "id": "113019",
+      "scenarioName": "waldoTS Novice",
+      "plays": 8,
+      "score": 140.39
+    },
+    {
+      "id": "392",
+      "scenarioName": "Controlsphere",
+      "plays": 7,
+      "score": 8847
+    },
+    {
+      "id": "551",
+      "scenarioName": "voxTargetSwitch 2",
+      "plays": 7,
+      "score": 102.45
+    },
+    {
+      "id": "2648",
+      "scenarioName": "beanTS",
+      "plays": 7,
+      "score": 114.14
+    },
+    {
+      "id": "103353",
+      "scenarioName": "VT Controlsphere Intermediate S5",
+      "plays": 7,
+      "score": 1884
+    },
+    {
+      "id": "104841",
+      "scenarioName": "VT Controlsphere Novice S5 Hard",
+      "plays": 7,
+      "score": 3252
+    },
+    {
+      "id": "5599",
+      "scenarioName": "Centering 90 Easy No Strafes",
+      "plays": 6,
+      "score": 18594
+    },
+    {
+      "id": "12640",
+      "scenarioName": "Smoothness Trainer Robot",
+      "plays": 6,
+      "score": 22374
+    },
+    {
+      "id": "101743",
+      "scenarioName": "VT Ground Intermediate S5",
+      "plays": 6,
+      "score": 2531
+    },
+    {
+      "id": "124981",
+      "scenarioName": "Controlsphere Far Larger",
+      "plays": 6,
+      "score": 10182
+    },
+    {
+      "id": "128691",
+      "scenarioName": "Leaptrack Goated 60% Larger",
+      "plays": 6,
+      "score": 2478
+    },
+    {
+      "id": "128774",
+      "scenarioName": "Flicker Plaza rAim Easy Less Blinks",
+      "plays": 6,
+      "score": 911.34
+    },
+    {
+      "id": "510",
+      "scenarioName": "PGTI Voltaic Easy",
+      "plays": 5,
+      "score": 1443
+    },
+    {
+      "id": "98045",
+      "scenarioName": "VT Snake Track Intermediate S5",
+      "plays": 5,
+      "score": 2437
+    },
+    {
+      "id": "101370",
+      "scenarioName": "VT Aether Novice S5",
+      "plays": 5,
+      "score": 2703
+    },
+    {
+      "id": "125002",
+      "scenarioName": "devTS Goated NR Static 5Bot",
+      "plays": 5,
+      "score": 732
+    },
+    {
+      "id": "128697",
+      "scenarioName": "Controlsphere OW Long Strafes 90%",
+      "plays": 5,
+      "score": 9084
+    },
+    {
+      "id": "185346",
+      "scenarioName": "Whisphere Viscose Easier",
+      "plays": 5,
+      "score": 16860
+    },
+    {
+      "id": "22601",
+      "scenarioName": "1w2ts Pasu Perfected",
+      "plays": 4,
+      "score": 72
+    },
+    {
+      "id": "38733",
+      "scenarioName": "FloatTS Angelic Easy",
+      "plays": 4,
+      "score": 97
+    },
+    {
+      "id": "70930",
+      "scenarioName": "Air CELESTIAL No UFO Easy",
+      "plays": 4,
+      "score": 868.17
+    },
+    {
+      "id": "111976",
+      "scenarioName": "VT Raw Control Entry S5 Precision Focus+",
+      "plays": 4,
+      "score": 4527
+    },
+    {
+      "id": "857",
+      "scenarioName": "voxTargetClick 20% Small",
+      "plays": 3,
+      "score": 72
+    },
+    {
+      "id": "12382",
+      "scenarioName": "Ascended Tracking 90 invincible fixed",
+      "plays": 3,
+      "score": 19840.02
+    },
+    {
+      "id": "111273",
+      "scenarioName": "waldoTS Intermediate",
+      "plays": 3,
+      "score": 133.2
+    },
+    {
+      "id": "125923",
+      "scenarioName": "1w3ts Pasu Perfected Micro Goated Larger",
+      "plays": 3,
+      "score": 1088
+    },
+    {
+      "id": "126338",
+      "scenarioName": "Air Pure Intermediate",
+      "plays": 3,
+      "score": 867.11
+    },
+    {
+      "id": "154215",
+      "scenarioName": "Plaza Palace Easy",
+      "plays": 3,
+      "score": 890.9
+    },
+    {
+      "id": "185342",
+      "scenarioName": "Smoothsphere Viscose Easier",
+      "plays": 3,
+      "score": 13797
+    },
+    {
+      "id": "11",
+      "scenarioName": "Tile Frenzy",
+      "plays": 2,
+      "score": 103.41
+    },
+    {
+      "id": "606",
+      "scenarioName": "Flicker Plaza rAim Easy",
+      "plays": 2,
+      "score": 876.08
+    },
+    {
+      "id": "9638",
+      "scenarioName": "Controlsphere OW",
+      "plays": 2,
+      "score": 6447
+    },
+    {
+      "id": "50447",
+      "scenarioName": "AA4V Smoothness 50 TE",
+      "plays": 2,
+      "score": 3476
+    },
+    {
+      "id": "104865",
+      "scenarioName": "VT DotTS Intermediate S5",
+      "plays": 2,
+      "score": 1001.5
+    },
+    {
+      "id": "105828",
+      "scenarioName": "VT Frogtagon Intermediate S5",
+      "plays": 2,
+      "score": 730
+    },
+    {
+      "id": "112023",
+      "scenarioName": "VT Controlsphere Entry S5 Precision Focus+",
+      "plays": 2,
+      "score": 3849
+    },
+    {
+      "id": "128795",
+      "scenarioName": "1w3ts reload Larger",
+      "plays": 2,
+      "score": 102
+    },
+    {
+      "id": "204403",
+      "scenarioName": "Air Angelic invincible 8 Easy",
+      "plays": 2,
+      "score": 3674
+    },
+    {
+      "id": "19",
+      "scenarioName": "Centering I 180 no strafes",
       "plays": 1,
-      "score": 25.71
+      "score": 10260
+    },
+    {
+      "id": "121",
+      "scenarioName": "Thin Aiming Long Invincible",
+      "plays": 1,
+      "score": 2675
+    },
+    {
+      "id": "21792",
+      "scenarioName": "Air Voltaic Easy Invincible 4",
+      "plays": 1,
+      "score": 2842
+    },
+    {
+      "id": "24116",
+      "scenarioName": "Controlsphere Click",
+      "plays": 1,
+      "score": 32
+    },
+    {
+      "id": "26275",
+      "scenarioName": "AD Duck Tappy Strafes Dodge",
+      "plays": 1,
+      "score": 2152.34
+    },
+    {
+      "id": "50460",
+      "scenarioName": "Sliding Sphere apex",
+      "plays": 1,
+      "score": 2775
+    },
+    {
+      "id": "50463",
+      "scenarioName": "Definitely Jumppads apex",
+      "plays": 1,
+      "score": 11004
+    },
+    {
+      "id": "76960",
+      "scenarioName": "Popcorn MV Intermediate",
+      "plays": 1,
+      "score": 200
+    },
+    {
+      "id": "77068",
+      "scenarioName": "Whisphere Small & Slow 75%",
+      "plays": 1,
+      "score": 12520
+    },
+    {
+      "id": "83043",
+      "scenarioName": "domiSwitch Easy",
+      "plays": 1,
+      "score": 5866.4
+    },
+    {
+      "id": "98048",
+      "scenarioName": "VT Raw Control Intermediate S5",
+      "plays": 1,
+      "score": 1738
+    },
+    {
+      "id": "98333",
+      "scenarioName": "VT Popcorn Intermediate S5",
+      "plays": 1,
+      "score": 410
+    },
+    {
+      "id": "101369",
+      "scenarioName": "VT Aether Intermediate S5",
+      "plays": 1,
+      "score": 1817
+    },
+    {
+      "id": "101744",
+      "scenarioName": "VT Ground Novice S5",
+      "plays": 1,
+      "score": 3183
+    },
+    {
+      "id": "124972",
+      "scenarioName": "Polarized Hell Easy 20% Slower",
+      "plays": 1,
+      "score": 2389
+    },
+    {
+      "id": "184652",
+      "scenarioName": "SmoothBot Perfected Easier",
+      "plays": 1,
+      "score": 4643.53
     }
   ]
 }
