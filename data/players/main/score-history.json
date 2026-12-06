@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "source": "kovaak-last-scores-by-name",
   "coverage": "partial",
-  "fetchedAt": "2026-12-05T22:45:08.370Z",
+  "fetchedAt": "2026-12-06T03:29:40.086Z",
   "records": [
     {
       "scenarioId": "16",
@@ -7581,7 +7581,16 @@
       "startedAt": "2026-11-14T16:04:59.685Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "scenarioName": "waldoTS Intermediate",
+      "error": "user/scenario/last-scores/by-name: HTTP 429"
+    },
+    {
+      "scenarioName": "VT Raw Control Entry S5 Precision Focus+",
+      "error": "user/scenario/last-scores/by-name: HTTP 429"
+    }
+  ],
   "possibleGaps": [
     {
       "scenarioName": "Whisphere",
