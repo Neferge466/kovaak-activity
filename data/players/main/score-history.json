@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "source": "kovaak-last-scores-by-name",
   "coverage": "partial",
-  "fetchedAt": "2026-12-11T03:14:49.068Z",
+  "fetchedAt": "2026-12-11T19:32:01.134Z",
   "records": [
     {
       "scenarioId": "16",
@@ -7581,20 +7581,7 @@
       "startedAt": "2026-11-14T16:04:59.685Z"
     }
   ],
-  "errors": [
-    {
-      "scenarioName": "Thin Aiming Long Invincible",
-      "error": "user/scenario/last-scores/by-name: HTTP 429"
-    },
-    {
-      "scenarioName": "domiSwitch Easy",
-      "error": "user/scenario/last-scores/by-name: HTTP 429"
-    },
-    {
-      "scenarioName": "Flicker Plaza rAim Easy",
-      "error": "user/scenario/last-scores/by-name: HTTP 429"
-    }
-  ],
+  "errors": [],
   "possibleGaps": [
     {
       "scenarioName": "Whisphere",
