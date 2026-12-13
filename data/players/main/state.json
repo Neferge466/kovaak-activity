@@ -10,7 +10,7 @@
   },
   "trackingSince": "2026-09-29T06:23:06.681Z",
   "latest": {
-    "capturedAt": "2026-12-13T02:00:23.557Z",
+    "capturedAt": "2026-12-13T15:51:35.782Z",
     "steamId": "76561199196193444",
     "timezone": "Asia/Shanghai",
     "totalPlays": 4222,
@@ -3836,6 +3836,16 @@
       "endDate": "2026-12-13",
       "status": "cross-day",
       "runs": 0,
+      "scenarios": []
+    },
+    {
+      "start": "2026-12-13T02:00:23.557Z",
+      "end": "2026-12-13T15:51:35.782Z",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "status": "assigned",
+      "runs": 0,
+      "date": "2026-12-13",
       "scenarios": []
     }
   ],
