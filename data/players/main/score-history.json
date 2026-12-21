@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "source": "kovaak-last-scores-by-name",
   "coverage": "partial",
-  "fetchedAt": "2026-12-20T23:51:15.789Z",
+  "fetchedAt": "2026-12-21T02:45:13.526Z",
   "records": [
     {
       "scenarioId": "16",
@@ -7581,7 +7581,12 @@
       "startedAt": "2026-11-14T16:04:59.685Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "scenarioName": "Tile Frenzy",
+      "error": "user/scenario/last-scores/by-name: HTTP 429"
+    }
+  ],
   "possibleGaps": [
     {
       "scenarioName": "Whisphere",
