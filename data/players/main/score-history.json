@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "source": "kovaak-last-scores-by-name",
   "coverage": "partial",
-  "fetchedAt": "2026-12-26T14:28:56.337Z",
+  "fetchedAt": "2026-12-26T18:59:14.474Z",
   "records": [
     {
       "scenarioId": "16",
@@ -7852,9 +7852,106 @@
       "timestamp": "2026-12-26T04:02:36.609Z",
       "score": 15876,
       "startedAt": "2026-12-26T04:01:37.641Z"
+    },
+    {
+      "scenarioId": "185346",
+      "scenarioName": "Whisphere Viscose Easier",
+      "timestamp": "2026-12-26T15:27:14.031Z",
+      "score": 17780,
+      "startedAt": "2026-12-26T15:26:14.689Z"
+    },
+    {
+      "scenarioId": "185346",
+      "scenarioName": "Whisphere Viscose Easier",
+      "timestamp": "2026-12-26T15:29:17.329Z",
+      "score": 17410,
+      "startedAt": "2026-12-26T15:28:18.806Z"
+    },
+    {
+      "scenarioId": "185346",
+      "scenarioName": "Whisphere Viscose Easier",
+      "timestamp": "2026-12-26T15:30:31.690Z",
+      "score": 18050,
+      "startedAt": "2026-12-26T15:29:33.126Z"
+    },
+    {
+      "scenarioId": "185346",
+      "scenarioName": "Whisphere Viscose Easier",
+      "timestamp": "2026-12-26T15:32:20.581Z",
+      "score": 18180,
+      "startedAt": "2026-12-26T15:31:20.365Z"
+    },
+    {
+      "scenarioId": "185346",
+      "scenarioName": "Whisphere Viscose Easier",
+      "timestamp": "2026-12-26T15:33:55.193Z",
+      "score": 18640,
+      "startedAt": "2026-12-26T15:32:56.637Z"
+    },
+    {
+      "scenarioId": "184652",
+      "scenarioName": "SmoothBot Perfected Easier",
+      "timestamp": "2026-12-26T15:35:14.517Z",
+      "score": 4616.14,
+      "startedAt": "2026-12-26T15:34:15.994Z"
+    },
+    {
+      "scenarioId": "185344",
+      "scenarioName": "Leapstrafes Control wobin Easier",
+      "timestamp": "2026-12-26T15:36:49.441Z",
+      "score": 3299,
+      "startedAt": "2026-12-26T15:35:50.819Z"
+    },
+    {
+      "scenarioId": "185344",
+      "scenarioName": "Leapstrafes Control wobin Easier",
+      "timestamp": "2026-12-26T15:38:05.723Z",
+      "score": 3488,
+      "startedAt": "2026-12-26T15:37:06.471Z"
+    },
+    {
+      "scenarioId": "185344",
+      "scenarioName": "Leapstrafes Control wobin Easier",
+      "timestamp": "2026-12-26T15:39:19.139Z",
+      "score": 3366,
+      "startedAt": "2026-12-26T15:38:20.625Z"
+    },
+    {
+      "scenarioId": "185344",
+      "scenarioName": "Leapstrafes Control wobin Easier",
+      "timestamp": "2026-12-26T15:42:21.849Z",
+      "score": 3570,
+      "startedAt": "2026-12-26T15:41:23.156Z"
+    },
+    {
+      "scenarioId": "185636",
+      "scenarioName": "Pasu Voltaic Reload Easier",
+      "timestamp": "2026-12-26T15:44:20.342Z",
+      "score": 83,
+      "startedAt": "2026-12-26T15:43:21.777Z"
+    },
+    {
+      "scenarioId": "185636",
+      "scenarioName": "Pasu Voltaic Reload Easier",
+      "timestamp": "2026-12-26T15:45:32.172Z",
+      "score": 80,
+      "startedAt": "2026-12-26T15:44:33.509Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "scenarioName": "Centering 90 Easy No Strafes",
+      "error": "user/scenario/last-scores/by-name: HTTP 429"
+    },
+    {
+      "scenarioName": "VT Bounceshot Intermediate",
+      "error": "user/scenario/last-scores/by-name: HTTP 429"
+    },
+    {
+      "scenarioName": "Popcorn MV Intermediate",
+      "error": "user/scenario/last-scores/by-name: HTTP 429"
+    }
+  ],
   "possibleGaps": [
     {
       "scenarioName": "Whisphere",

@@ -10,7 +10,7 @@
   },
   "trackingSince": "2026-09-29T06:23:06.681Z",
   "latest": {
-    "capturedAt": "2026-12-26T14:28:56.322Z",
+    "capturedAt": "2026-12-26T18:59:14.433Z",
     "steamId": "76561199196193444",
     "timezone": "Asia/Shanghai",
     "totalPlays": 4222,
@@ -4334,9 +4334,36 @@
       "runs": 0,
       "date": "2026-12-26",
       "scenarios": []
+    },
+    {
+      "start": "2026-12-26T14:28:56.322Z",
+      "end": "2026-12-26T18:59:14.433Z",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-27",
+      "status": "cross-day",
+      "runs": 0,
+      "scenarios": []
     }
   ],
   "pbEvents": [
+    {
+      "timestamp": "2026-12-26T15:44:20.340Z",
+      "scenarioName": "Pasu Voltaic Reload Easier",
+      "scenarioId": "185636",
+      "score": 83
+    },
+    {
+      "timestamp": "2026-12-26T15:42:21.846Z",
+      "scenarioName": "Leapstrafes Control wobin Easier",
+      "scenarioId": "185344",
+      "score": 3570
+    },
+    {
+      "timestamp": "2026-12-26T15:33:55.191Z",
+      "scenarioName": "Whisphere Viscose Easier",
+      "scenarioId": "185346",
+      "score": 18640
+    },
     {
       "timestamp": "2026-12-26T03:48:58.983Z",
       "scenarioName": "1w3ts reload",
