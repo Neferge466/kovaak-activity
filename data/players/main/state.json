@@ -6,19 +6,19 @@
     "username": "NEFOR",
     "displayName": "NEFOR",
     "timezone": "Asia/Shanghai",
-    "totalPlays": 4222
+    "totalPlays": 4275
   },
   "trackingSince": "2026-09-29T06:23:06.681Z",
   "latest": {
-    "capturedAt": "2026-12-26T18:59:14.433Z",
+    "capturedAt": "2026-12-26T22:41:52.305Z",
     "steamId": "76561199196193444",
     "timezone": "Asia/Shanghai",
-    "totalPlays": 4222,
+    "totalPlays": 4275,
     "scenarios": [
       {
         "id": "2152",
         "scenarioName": "Kindafar Long Strafes",
-        "plays": 595,
+        "plays": 597,
         "score": 17964
       },
       {
@@ -30,7 +30,7 @@
       {
         "id": "84880",
         "scenarioName": "voxTargetSwitch 2 Large",
-        "plays": 209,
+        "plays": 221,
         "score": 121.05
       },
       {
@@ -54,7 +54,7 @@
       {
         "id": "653",
         "scenarioName": "voxTargetSwitch Click",
-        "plays": 157,
+        "plays": 161,
         "score": 95
       },
       {
@@ -106,6 +106,12 @@
         "score": 730
       },
       {
+        "id": "135509",
+        "scenarioName": "FloatTS Angelic Easy Larger",
+        "plays": 59,
+        "score": 109.4
+      },
+      {
         "id": "101560",
         "scenarioName": "VT Snake Track Novice S5",
         "plays": 55,
@@ -118,28 +124,22 @@
         "score": 56
       },
       {
-        "id": "135509",
-        "scenarioName": "FloatTS Angelic Easy Larger",
-        "plays": 52,
-        "score": 107
-      },
-      {
         "id": "34963",
         "scenarioName": "Whisphere",
-        "plays": 51,
+        "plays": 52,
         "score": 12950
-      },
-      {
-        "id": "43",
-        "scenarioName": "1wall5targets_pasu Reload",
-        "plays": 48,
-        "score": 103
       },
       {
         "id": "129353",
         "scenarioName": "beanTS Larger",
-        "plays": 47,
+        "plays": 51,
         "score": 131
+      },
+      {
+        "id": "43",
+        "scenarioName": "1wall5targets_pasu Reload",
+        "plays": 49,
+        "score": 103
       },
       {
         "id": "76965",
@@ -202,6 +202,12 @@
         "score": 1090.13
       },
       {
+        "id": "783",
+        "scenarioName": "Pokeball Frenzy Auto TE Wide",
+        "plays": 31,
+        "score": 2940
+      },
+      {
         "id": "48910",
         "scenarioName": "close diff bots",
         "plays": 31,
@@ -236,12 +242,6 @@
         "scenarioName": "Whisphere Small & Slow 55%",
         "plays": 28,
         "score": 14000
-      },
-      {
-        "id": "783",
-        "scenarioName": "Pokeball Frenzy Auto TE Wide",
-        "plays": 26,
-        "score": 2940
       },
       {
         "id": "24967",
@@ -298,6 +298,12 @@
         "score": 550
       },
       {
+        "id": "215",
+        "scenarioName": "1w3ts reload",
+        "plays": 17,
+        "score": 89
+      },
+      {
         "id": "233",
         "scenarioName": "Narrow Strafe",
         "plays": 17,
@@ -314,12 +320,6 @@
         "scenarioName": "VT Controlsphere Novice S5",
         "plays": 17,
         "score": 3036
-      },
-      {
-        "id": "215",
-        "scenarioName": "1w3ts reload",
-        "plays": 15,
-        "score": 88
       },
       {
         "id": "103210",
@@ -424,16 +424,28 @@
         "score": 11550
       },
       {
+        "id": "185346",
+        "scenarioName": "Whisphere Viscose Easier",
+        "plays": 10,
+        "score": 18640
+      },
+      {
+        "id": "24955",
+        "scenarioName": "VT Bounceshot Intermediate",
+        "plays": 9,
+        "score": 620
+      },
+      {
         "id": "98867",
         "scenarioName": "cloverRawControl Easy 80% Speed",
         "plays": 9,
         "score": 8394
       },
       {
-        "id": "24955",
-        "scenarioName": "VT Bounceshot Intermediate",
+        "id": "551",
+        "scenarioName": "voxTargetSwitch 2",
         "plays": 8,
-        "score": 620
+        "score": 102.45
       },
       {
         "id": "113019",
@@ -446,12 +458,6 @@
         "scenarioName": "Controlsphere",
         "plays": 7,
         "score": 8847
-      },
-      {
-        "id": "551",
-        "scenarioName": "voxTargetSwitch 2",
-        "plays": 7,
-        "score": 102.45
       },
       {
         "id": "2648",
@@ -470,6 +476,12 @@
         "scenarioName": "VT Controlsphere Novice S5 Hard",
         "plays": 7,
         "score": 3252
+      },
+      {
+        "id": "510",
+        "scenarioName": "PGTI Voltaic Easy",
+        "plays": 6,
+        "score": 1443
       },
       {
         "id": "5599",
@@ -508,12 +520,6 @@
         "score": 911.34
       },
       {
-        "id": "510",
-        "scenarioName": "PGTI Voltaic Easy",
-        "plays": 5,
-        "score": 1443
-      },
-      {
         "id": "98045",
         "scenarioName": "VT Snake Track Intermediate S5",
         "plays": 5,
@@ -538,12 +544,6 @@
         "score": 9084
       },
       {
-        "id": "185346",
-        "scenarioName": "Whisphere Viscose Easier",
-        "plays": 5,
-        "score": 16860
-      },
-      {
         "id": "22601",
         "scenarioName": "1w2ts Pasu Perfected",
         "plays": 4,
@@ -566,6 +566,12 @@
         "scenarioName": "VT Raw Control Entry S5 Precision Focus+",
         "plays": 4,
         "score": 4527
+      },
+      {
+        "id": "185344",
+        "scenarioName": "Leapstrafes Control wobin Easier",
+        "plays": 4,
+        "score": 3570
       },
       {
         "id": "857",
@@ -656,6 +662,18 @@
         "scenarioName": "1w3ts reload Larger",
         "plays": 2,
         "score": 102
+      },
+      {
+        "id": "184652",
+        "scenarioName": "SmoothBot Perfected Easier",
+        "plays": 2,
+        "score": 4643.53
+      },
+      {
+        "id": "185636",
+        "scenarioName": "Pasu Voltaic Reload Easier",
+        "plays": 2,
+        "score": 83
       },
       {
         "id": "204403",
@@ -752,12 +770,6 @@
         "scenarioName": "Polarized Hell Easy 20% Slower",
         "plays": 1,
         "score": 2389
-      },
-      {
-        "id": "184652",
-        "scenarioName": "SmoothBot Perfected Easier",
-        "plays": 1,
-        "score": 4643.53
       }
     ]
   },
@@ -4343,6 +4355,97 @@
       "status": "cross-day",
       "runs": 0,
       "scenarios": []
+    },
+    {
+      "start": "2026-12-26T18:59:14.433Z",
+      "end": "2026-12-26T22:41:52.305Z",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "status": "assigned",
+      "runs": 53,
+      "date": "2026-12-27",
+      "scenarios": [
+        {
+          "id": "2152",
+          "scenarioName": "Kindafar Long Strafes",
+          "runs": 2
+        },
+        {
+          "id": "84880",
+          "scenarioName": "voxTargetSwitch 2 Large",
+          "runs": 12
+        },
+        {
+          "id": "653",
+          "scenarioName": "voxTargetSwitch Click",
+          "runs": 4
+        },
+        {
+          "id": "135509",
+          "scenarioName": "FloatTS Angelic Easy Larger",
+          "runs": 7
+        },
+        {
+          "id": "34963",
+          "scenarioName": "Whisphere",
+          "runs": 1
+        },
+        {
+          "id": "129353",
+          "scenarioName": "beanTS Larger",
+          "runs": 4
+        },
+        {
+          "id": "43",
+          "scenarioName": "1wall5targets_pasu Reload",
+          "runs": 1
+        },
+        {
+          "id": "783",
+          "scenarioName": "Pokeball Frenzy Auto TE Wide",
+          "runs": 5
+        },
+        {
+          "id": "215",
+          "scenarioName": "1w3ts reload",
+          "runs": 2
+        },
+        {
+          "id": "185346",
+          "scenarioName": "Whisphere Viscose Easier",
+          "runs": 5
+        },
+        {
+          "id": "24955",
+          "scenarioName": "VT Bounceshot Intermediate",
+          "runs": 1
+        },
+        {
+          "id": "551",
+          "scenarioName": "voxTargetSwitch 2",
+          "runs": 1
+        },
+        {
+          "id": "510",
+          "scenarioName": "PGTI Voltaic Easy",
+          "runs": 1
+        },
+        {
+          "id": "185344",
+          "scenarioName": "Leapstrafes Control wobin Easier",
+          "runs": 4
+        },
+        {
+          "id": "184652",
+          "scenarioName": "SmoothBot Perfected Easier",
+          "runs": 1
+        },
+        {
+          "id": "185636",
+          "scenarioName": "Pasu Voltaic Reload Easier",
+          "runs": 2
+        }
+      ]
     }
   ],
   "pbEvents": [
