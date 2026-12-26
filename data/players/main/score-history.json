@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "source": "kovaak-last-scores-by-name",
   "coverage": "partial",
-  "fetchedAt": "2026-12-26T01:40:52.069Z",
+  "fetchedAt": "2026-12-26T07:49:43.154Z",
   "records": [
     {
       "scenarioId": "16",
@@ -7579,6 +7579,279 @@
       "timestamp": "2026-11-14T16:05:58.997Z",
       "score": 96.1,
       "startedAt": "2026-11-14T16:04:59.685Z"
+    },
+    {
+      "scenarioId": "84880",
+      "scenarioName": "voxTargetSwitch 2 Large",
+      "timestamp": "2026-12-26T02:40:31.945Z",
+      "score": 112.25,
+      "startedAt": "2026-12-26T02:39:32.965Z"
+    },
+    {
+      "scenarioId": "84880",
+      "scenarioName": "voxTargetSwitch 2 Large",
+      "timestamp": "2026-12-26T02:41:43.223Z",
+      "score": 113,
+      "startedAt": "2026-12-26T02:40:44.213Z"
+    },
+    {
+      "scenarioId": "84880",
+      "scenarioName": "voxTargetSwitch 2 Large",
+      "timestamp": "2026-12-26T02:42:58.355Z",
+      "score": 112.7,
+      "startedAt": "2026-12-26T02:41:59.218Z"
+    },
+    {
+      "scenarioId": "84880",
+      "scenarioName": "voxTargetSwitch 2 Large",
+      "timestamp": "2026-12-26T02:44:43.452Z",
+      "score": 116,
+      "startedAt": "2026-12-26T02:43:44.476Z"
+    },
+    {
+      "scenarioId": "84880",
+      "scenarioName": "voxTargetSwitch 2 Large",
+      "timestamp": "2026-12-26T02:46:42.474Z",
+      "score": 118.95,
+      "startedAt": "2026-12-26T02:45:43.502Z"
+    },
+    {
+      "scenarioId": "84880",
+      "scenarioName": "voxTargetSwitch 2 Large",
+      "timestamp": "2026-12-26T02:47:58.722Z",
+      "score": 118.35,
+      "startedAt": "2026-12-26T02:46:59.720Z"
+    },
+    {
+      "scenarioId": "84880",
+      "scenarioName": "voxTargetSwitch 2 Large",
+      "timestamp": "2026-12-26T02:49:29.293Z",
+      "score": 116,
+      "startedAt": "2026-12-26T02:48:30.305Z"
+    },
+    {
+      "scenarioId": "84880",
+      "scenarioName": "voxTargetSwitch 2 Large",
+      "timestamp": "2026-12-26T02:50:56.143Z",
+      "score": 116.25,
+      "startedAt": "2026-12-26T02:49:57.167Z"
+    },
+    {
+      "scenarioId": "84880",
+      "scenarioName": "voxTargetSwitch 2 Large",
+      "timestamp": "2026-12-26T02:53:25.803Z",
+      "score": 114,
+      "startedAt": "2026-12-26T02:52:26.694Z"
+    },
+    {
+      "scenarioId": "84880",
+      "scenarioName": "voxTargetSwitch 2 Large",
+      "timestamp": "2026-12-26T02:55:30.366Z",
+      "score": 116,
+      "startedAt": "2026-12-26T02:54:31.230Z"
+    },
+    {
+      "scenarioId": "129353",
+      "scenarioName": "beanTS Larger",
+      "timestamp": "2026-12-26T02:57:45.395Z",
+      "score": 122,
+      "startedAt": "2026-12-26T02:56:44.852Z"
+    },
+    {
+      "scenarioId": "129353",
+      "scenarioName": "beanTS Larger",
+      "timestamp": "2026-12-26T02:58:50.826Z",
+      "score": 125.7,
+      "startedAt": "2026-12-26T02:57:51.849Z"
+    },
+    {
+      "scenarioId": "129353",
+      "scenarioName": "beanTS Larger",
+      "timestamp": "2026-12-26T03:00:26.688Z",
+      "score": 129,
+      "startedAt": "2026-12-26T02:59:27.731Z"
+    },
+    {
+      "scenarioId": "129353",
+      "scenarioName": "beanTS Larger",
+      "timestamp": "2026-12-26T03:01:36.370Z",
+      "score": 126,
+      "startedAt": "2026-12-26T03:00:37.370Z"
+    },
+    {
+      "scenarioId": "135509",
+      "scenarioName": "FloatTS Angelic Easy Larger",
+      "timestamp": "2026-12-26T03:03:56.947Z",
+      "score": 107.9,
+      "startedAt": "2026-12-26T03:02:30.570Z"
+    },
+    {
+      "scenarioId": "135509",
+      "scenarioName": "FloatTS Angelic Easy Larger",
+      "timestamp": "2026-12-26T03:05:07.625Z",
+      "score": 106.9,
+      "startedAt": "2026-12-26T03:04:08.629Z"
+    },
+    {
+      "scenarioId": "135509",
+      "scenarioName": "FloatTS Angelic Easy Larger",
+      "timestamp": "2026-12-26T03:06:26.990Z",
+      "score": 103,
+      "startedAt": "2026-12-26T03:05:27.954Z"
+    },
+    {
+      "scenarioId": "135509",
+      "scenarioName": "FloatTS Angelic Easy Larger",
+      "timestamp": "2026-12-26T03:22:48.424Z",
+      "score": 106.35,
+      "startedAt": "2026-12-26T03:21:49.483Z"
+    },
+    {
+      "scenarioId": "135509",
+      "scenarioName": "FloatTS Angelic Easy Larger",
+      "timestamp": "2026-12-26T03:24:00.847Z",
+      "score": 109.4,
+      "startedAt": "2026-12-26T03:23:01.836Z"
+    },
+    {
+      "scenarioId": "135509",
+      "scenarioName": "FloatTS Angelic Easy Larger",
+      "timestamp": "2026-12-26T03:25:12.347Z",
+      "score": 107.05,
+      "startedAt": "2026-12-26T03:24:13.374Z"
+    },
+    {
+      "scenarioId": "135509",
+      "scenarioName": "FloatTS Angelic Easy Larger",
+      "timestamp": "2026-12-26T03:26:19.895Z",
+      "score": 105.85,
+      "startedAt": "2026-12-26T03:25:20.922Z"
+    },
+    {
+      "scenarioId": "653",
+      "scenarioName": "voxTargetSwitch Click",
+      "timestamp": "2026-12-26T03:27:58.484Z",
+      "score": 74,
+      "startedAt": "2026-12-26T03:26:59.542Z"
+    },
+    {
+      "scenarioId": "653",
+      "scenarioName": "voxTargetSwitch Click",
+      "timestamp": "2026-12-26T03:29:02.773Z",
+      "score": 86,
+      "startedAt": "2026-12-26T03:28:03.822Z"
+    },
+    {
+      "scenarioId": "653",
+      "scenarioName": "voxTargetSwitch Click",
+      "timestamp": "2026-12-26T03:30:28.855Z",
+      "score": 93,
+      "startedAt": "2026-12-26T03:29:29.863Z"
+    },
+    {
+      "scenarioId": "653",
+      "scenarioName": "voxTargetSwitch Click",
+      "timestamp": "2026-12-26T03:33:37.576Z",
+      "score": 81,
+      "startedAt": "2026-12-26T03:32:38.622Z"
+    },
+    {
+      "scenarioId": "783",
+      "scenarioName": "Pokeball Frenzy Auto TE Wide",
+      "timestamp": "2026-12-26T03:40:46.225Z",
+      "score": 2760,
+      "startedAt": "2026-12-26T03:39:47.229Z"
+    },
+    {
+      "scenarioId": "783",
+      "scenarioName": "Pokeball Frenzy Auto TE Wide",
+      "timestamp": "2026-12-26T03:42:38.533Z",
+      "score": 2880,
+      "startedAt": "2026-12-26T03:41:39.535Z"
+    },
+    {
+      "scenarioId": "783",
+      "scenarioName": "Pokeball Frenzy Auto TE Wide",
+      "timestamp": "2026-12-26T03:44:00.840Z",
+      "score": 2850,
+      "startedAt": "2026-12-26T03:43:01.890Z"
+    },
+    {
+      "scenarioId": "783",
+      "scenarioName": "Pokeball Frenzy Auto TE Wide",
+      "timestamp": "2026-12-26T03:45:03.769Z",
+      "score": 2940,
+      "startedAt": "2026-12-26T03:44:04.744Z"
+    },
+    {
+      "scenarioId": "783",
+      "scenarioName": "Pokeball Frenzy Auto TE Wide",
+      "timestamp": "2026-12-26T03:46:14.820Z",
+      "score": 2850,
+      "startedAt": "2026-12-26T03:45:15.862Z"
+    },
+    {
+      "scenarioId": "215",
+      "scenarioName": "1w3ts reload",
+      "timestamp": "2026-12-26T03:47:53.105Z",
+      "score": 83,
+      "startedAt": "2026-12-26T03:46:54.103Z"
+    },
+    {
+      "scenarioId": "215",
+      "scenarioName": "1w3ts reload",
+      "timestamp": "2026-12-26T03:48:58.980Z",
+      "score": 89,
+      "startedAt": "2026-12-26T03:47:59.988Z"
+    },
+    {
+      "scenarioId": "551",
+      "scenarioName": "voxTargetSwitch 2",
+      "timestamp": "2026-12-26T03:51:20.005Z",
+      "score": 97,
+      "startedAt": "2026-12-26T03:50:21.041Z"
+    },
+    {
+      "scenarioId": "43",
+      "scenarioName": "1wall5targets_pasu Reload",
+      "timestamp": "2026-12-26T03:54:27.215Z",
+      "score": 97,
+      "startedAt": "2026-12-26T03:53:02.558Z"
+    },
+    {
+      "scenarioId": "24955",
+      "scenarioName": "VT Bounceshot Intermediate",
+      "timestamp": "2026-12-26T03:55:42.291Z",
+      "score": 580,
+      "startedAt": "2026-12-26T03:54:43.331Z"
+    },
+    {
+      "scenarioId": "34963",
+      "scenarioName": "Whisphere",
+      "timestamp": "2026-12-26T03:58:44.464Z",
+      "score": 11330,
+      "startedAt": "2026-12-26T03:57:45.497Z"
+    },
+    {
+      "scenarioId": "510",
+      "scenarioName": "PGTI Voltaic Easy",
+      "timestamp": "2026-12-26T04:00:03.129Z",
+      "score": 1262,
+      "startedAt": "2026-12-26T03:59:04.167Z"
+    },
+    {
+      "scenarioId": "2152",
+      "scenarioName": "Kindafar Long Strafes",
+      "timestamp": "2026-12-26T04:01:31.512Z",
+      "score": 16200,
+      "startedAt": "2026-12-26T04:00:32.410Z"
+    },
+    {
+      "scenarioId": "2152",
+      "scenarioName": "Kindafar Long Strafes",
+      "timestamp": "2026-12-26T04:02:36.609Z",
+      "score": 15876,
+      "startedAt": "2026-12-26T04:01:37.641Z"
     }
   ],
   "errors": [],
@@ -7598,6 +7871,10 @@
     {
       "scenarioName": "WhisphereRawControl",
       "detectedAt": "2026-10-06T09:43:01.425Z"
+    },
+    {
+      "scenarioName": "voxTargetSwitch 2 Large",
+      "detectedAt": "2026-12-26T07:49:43.154Z"
     }
   ]
 }
