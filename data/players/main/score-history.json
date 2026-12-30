@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "source": "kovaak-last-scores-by-name",
   "coverage": "partial",
-  "fetchedAt": "2026-12-29T23:47:54.951Z",
+  "fetchedAt": "2026-12-30T03:45:59.253Z",
   "records": [
     {
       "scenarioId": "16",
@@ -7938,7 +7938,20 @@
       "startedAt": "2026-12-26T15:44:33.509Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "scenarioName": "Ascended Tracking 90 invincible fixed",
+      "error": "user/scenario/last-scores/by-name: HTTP 429"
+    },
+    {
+      "scenarioName": "waldoTS Intermediate",
+      "error": "user/scenario/last-scores/by-name: HTTP 429"
+    },
+    {
+      "scenarioName": "Air Voltaic Easy Invincible 4",
+      "error": "user/scenario/last-scores/by-name: HTTP 429"
+    }
+  ],
   "possibleGaps": [
     {
       "scenarioName": "Whisphere",
