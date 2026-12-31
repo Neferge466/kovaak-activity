@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "source": "kovaak-last-scores-by-name",
   "coverage": "partial",
-  "fetchedAt": "2026-12-30T23:53:10.708Z",
+  "fetchedAt": "2026-12-31T03:55:41.552Z",
   "records": [
     {
       "scenarioId": "16",
@@ -7938,7 +7938,24 @@
       "startedAt": "2026-12-26T15:44:33.509Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "scenarioName": "Centering I 180 no strafes",
+      "error": "user/scenario/last-scores/by-name: HTTP 429"
+    },
+    {
+      "scenarioName": "Definitely Jumppads apex",
+      "error": "user/scenario/last-scores/by-name: HTTP 429"
+    },
+    {
+      "scenarioName": "VT Controlsphere Entry S5 Precision Focus+",
+      "error": "user/scenario/last-scores/by-name: HTTP 429"
+    },
+    {
+      "scenarioName": "Polarized Hell Easy 20% Slower",
+      "error": "user/scenario/last-scores/by-name: HTTP 429"
+    }
+  ],
   "possibleGaps": [
     {
       "scenarioName": "Whisphere",
